@@ -1,0 +1,24 @@
+/* colors
+body and #2021F orange #EE6E4D black gradient*/
+:root {
+    --primary: #EE6E4D;
+    --primary-dark: #cc4019;
+    --secondary: #A0A0A0;
+    --dark-bg: #2021F;
+    --dark-gray: #1a1a1a;
+    --dark-gray-dark: #000000;
+    --orange: #EE6E4D;
+    --black: #000000;
+}
+button {
+    background-color: var(--primary);
+    color: var(--black);
+}
+
+button:hover {
+    background-color: var(--primary-dark);
+}
+
+body {
+    background-color: var(--dark-bg);
+}
